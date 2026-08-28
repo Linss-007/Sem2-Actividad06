@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="1. Ascención/1. Ascención.csproj" Id="8f8cc25c-dba4-4a18-9dac-7593bc09ed63" />
+  <Project Path="10. MCD/10. MCD.csproj" Id="543da0f1-2756-437d-a6a7-33af999d5b1b" />
+  <Project Path="2. Pares ascención/2. Pares ascención.csproj" Id="29efcd9f-27a1-471e-a902-eb022d611701" />
+  <Project Path="3. Contar digitos/3. Contar digitos.csproj" Id="7b7780b7-c6bf-4d0e-9485-8bb9f57135ef" />
+  <Project Path="4. Sumar digitos/4. Sumar digitos.csproj" Id="45a07b00-ce7f-4f10-a6d2-c1a02adca188" />
+  <Project Path="5. Multiplicar/5. Multiplicar.csproj" Id="fb9ef3a0-b36a-4635-9506-80efb0539fdf" />
+  <Project Path="6. Contar Letras/6. Contar Letras.csproj" Id="1f330eec-7aa0-4e43-978f-593c576dcfe6" />
+  <Project Path="7. Contar vocales/7. Contar vocales.csproj" Id="056f9692-28ef-432a-99ca-612825abd9fe" />
+  <Project Path="8. Palindroma/8. Palindroma.csproj" Id="a557ed4d-d11d-4acf-bf4c-049fd48afdd0" />
+  <Project Path="9. Binario/9. Binario.csproj" Id="ebd78e75-4591-495d-add4-fd8f04975f89" />
+</Solution>
